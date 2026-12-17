@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "proxy-monster-key", "description": "proxy.monster API key", "password": true }
+  ],
+  "servers": {
+    "proxy-monster": {
+      "type": "http",
+      "url": "https://mcp.proxy.monster/mcp",
+      "headers": { "Authorization": "Bearer ${input:proxy-monster-key}" }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "proxy-monster": {
+      "url": "https://mcp.proxy.monster/mcp"
+    }
+  }
+}

@@ -106,6 +106,14 @@ Click **Add to Cursor** above, or add this to `~/.cursor/mcp.json`:
 }
 ```
 
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/proxy-monster/mcp
+```
+
+The extension ([`gemini-extension.json`](gemini-extension.json)) adds the server with sign-in. Codex, Claude Desktop (config file) and VS Code: see the ready-to-copy files in [`examples/`](examples/).
+
 ### VS Code, Windsurf, Cline and other clients
 
 Use the same `url`. Clients that do not support OAuth can send an API key:
@@ -155,6 +163,8 @@ Use the same `url`. Clients that do not support OAuth can send an API key:
 | Static IPs for long sessions | "What would 5 static ISP proxies in the US cost for 3 months?" |
 | Account housekeeping | "How much residential traffic do I have left?" · "Renew my datacenter proxies for another month." |
 
+More example conversations for Claude, ChatGPT, Cursor and Claude Code: [`examples/README.md`](examples/README.md).
+
 ## FAQ
 
 **What is the proxy.monster MCP server?**
@@ -174,6 +184,12 @@ HTTP, HTTPS and SOCKS5 on every pool. Static ISP proxies also carry UDP over SOC
 
 **Is there an API besides MCP?**
 Yes, a REST API with the same features. Create an API key in your dashboard, under **Developers**.
+
+## More from proxy.monster
+
+- [proxy-monster/docs](https://github.com/proxy-monster/docs): REST API, OpenAPI, proxy connection guides and code examples ([Discussions](https://github.com/proxy-monster/docs/discussions))
+- [proxy-monster/proxy-data](https://github.com/proxy-monster/proxy-data): open data on proxy providers, KYC Index and crypto payment matrix (CC BY 4.0)
+- [proxy-monster/free-proxy-list](https://github.com/proxy-monster/free-proxy-list): free HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, tested every few minutes
 
 ## Support
 

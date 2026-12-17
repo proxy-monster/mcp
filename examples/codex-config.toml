@@ -1,0 +1,5 @@
+# ~/.codex/config.toml
+# Put your key in PROXY_MONSTER_API_KEY before you start Codex.
+[mcp_servers.proxy-monster]
+url = "https://mcp.proxy.monster/mcp"
+bearer_token_env_var = "PROXY_MONSTER_API_KEY"

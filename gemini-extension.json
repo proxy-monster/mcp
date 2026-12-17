@@ -1,0 +1,10 @@
+{
+  "name": "proxy-monster",
+  "version": "1.0.0",
+  "description": "Buy and manage no-KYC residential, ISP, datacenter and IPv6 proxies from Gemini CLI.",
+  "mcpServers": {
+    "proxy-monster": {
+      "httpUrl": "https://mcp.proxy.monster/mcp"
+    }
+  }
+}

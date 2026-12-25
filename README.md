@@ -135,7 +135,7 @@ Use the same `url`. Clients that do not support OAuth can send an API key:
 |---|---|---|
 | `get_account` | E-mail, balance, and whether this connection may spend | no |
 | `list_products` | Products with public prices, volume tiers, durations and countries | no |
-| `get_quote` | Exact price of a configuration, with tiers, reseller discount and promo code | no |
+| `get_quote` | Exact price of a new order or of a renewal, with tiers, reseller discount and promo code. When payments are allowed, a `quote_id` valid 10 minutes | no |
 | `list_locations` | Countries, targeting (country / state / city), session types and protocols | no |
 | `list_services` | Your proxy services with status, expiry and traffic left | no |
 | `get_service` | Connection details of one service: host, ports, username, password, allowed IPs | no |
@@ -143,12 +143,14 @@ Use the same `url`. Clients that do not support OAuth can send an API key:
 | `generate_proxies` | Ready-to-paste proxy lines, with targeting and rotating or sticky sessions | no |
 | `get_code_sample` | cURL, Python and Node.js snippets that send a request through a proxy | no |
 | `create_topup_link` | Link to the add-funds page, where you pay by card or crypto yourself | no |
-| `create_order` | Buys proxies and pays from your balance | **yes** |
-| `renew_service` | Renews a proxy and pays from your balance | **yes** |
+| `create_order` | Buys what a quote describes, at its exact price, from your balance | **yes** |
+| `renew_service` | Renews a proxy from a renewal quote, at its exact price, from your balance | **yes** |
 
 ## Spending is off by default
 
-- A new connection can read your account but **cannot buy anything**. You allow spending for that connection when you sign in; for an API key, spending is a permission you give the key.
+- A new connection can read your account but **cannot buy anything**. You allow spending for that connection when you sign in or later in the dashboard; for an API key, spending is a permission you give the key.
+- Allowing it asks you to **confirm it is you** (password, plus your two-step code if you use one, or a code by e-mail when your account has neither) and to **choose your limits**: a maximum per order and per 24 hours, or no limit. We send you an e-mail.
+- Buying takes two steps: `get_quote` gives a price and a `quote_id`, then `create_order` or `renew_service` buys with it. A quote is valid 10 minutes, for one purchase, at exactly that price. If the price moved, or the purchase is above your limit, nothing is bought.
 - `create_order` and `renew_service` only pay from your **account balance**, never from a card. Your agent has to show you the configuration and the total and get an explicit yes before it calls them.
 - Every purchase carries an idempotency key, so a retried call never buys twice.
 - Adding funds always happens on our website, by you: the agent can only give you the link.

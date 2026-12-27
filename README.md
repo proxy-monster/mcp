@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/transport-Streamable_HTTP-0a0a0a?style=flat-square" alt="Streamable HTTP">
   <img src="https://img.shields.io/badge/auth-OAuth_%7C_API_key-0a0a0a?style=flat-square" alt="OAuth or API key">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-ffd400?style=flat-square" alt="MIT license"></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-proxy-monster-mcp-099e0370"><img src="https://mcp-index.tensorblock.co/v1/servers/github-proxy-monster-mcp-099e0370/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
